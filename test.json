@@ -1,0 +1,32 @@
+[
+  {
+    "user_id": "a06fb59b-e675-4efc-b6d9-b53cc865bd33", 
+    "event_count": 1,
+    "event_type": "purchase",
+    "category": "auth"
+  },
+  {
+    "user_id": "6575b7b0-0228-4b6b-9b18-cc3410404617", 
+    "event_count": 2,
+    "event_type": "post",
+    "category": "content"
+  },
+  {
+    "user_id": "37bfe5b4-aca8-44b0-8f46-886fb8a1fa77", 
+    "event_count": 4,
+    "event_type": "like",
+    "category": "engagement"
+  },
+  {
+    "user_id": "7e058f01-2ed8-40c5-baa9-f89fdc40073f", 
+    "event_count": 1,
+    "event_type": "like",
+    "category": "engagement"
+  },
+  {
+    "user_id": "8e559148-b4eb-4818-a24e-21e20e3b5e6d", 
+    "event_count": 10,
+    "event_type": "comment",
+    "category": "engagement"
+  }  
+]
